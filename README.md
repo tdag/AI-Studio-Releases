@@ -13,19 +13,21 @@
 </div>
 
 <!-- studio-downloads -->
-## 下载 · v2.0.0
+## 下载 · v2.0.1
 
 | 平台 | 下载与使用 |
 | --- | --- |
-| Windows x64 正式版 | [下载安装包](https://github.com/tdag/AI-Studio-Releases/releases/download/v2.0.0/AI-Studio-2.0.0-Setup.exe) |
-| Mac Apple Silicon（M 系列） | [未签名测试版](https://github.com/tdag/AI-Studio-Releases/releases/download/v2.0.0/AI-Studio-2.0.0-macOS-Apple-Silicon-Unsigned-Beta.zip) |
-| Mac Intel | [未签名测试版](https://github.com/tdag/AI-Studio-Releases/releases/download/v2.0.0/AI-Studio-2.0.0-macOS-Intel-Unsigned-Beta.zip) |
+| Windows x64 正式版 | [下载安装包](https://github.com/tdag/AI-Studio-Releases/releases/download/v2.0.1/AI-Studio-2.0.1-Setup.exe) |
+| Mac Apple Silicon（M 系列） | [未签名测试版](https://github.com/tdag/AI-Studio-Releases/releases/download/v2.0.1/AI-Studio-2.0.1-macOS-Apple-Silicon-Unsigned-Beta.zip) |
+| Mac Intel | [未签名测试版](https://github.com/tdag/AI-Studio-Releases/releases/download/v2.0.1/AI-Studio-2.0.1-macOS-Intel-Unsigned-Beta.zip) |
 | iPhone 和 Android | [打开手机网页版](https://tdag.github.io/AI-Studio-Releases/) |
 
-[更新说明与文件校验值](https://github.com/tdag/AI-Studio-Releases/releases/tag/v2.0.0) · [所有版本](https://github.com/tdag/AI-Studio-Releases/releases)
+[更新说明与文件校验值](https://github.com/tdag/AI-Studio-Releases/releases/tag/v2.0.1) · [所有版本](https://github.com/tdag/AI-Studio-Releases/releases)
 
 **Mac 测试说明**　两个包均未做 Apple 开发者签名、公证或 Mac 真机验收，系统可能阻止打开。解压后运行 AI Studio.app，工作台在默认浏览器中打开。
 <!-- /studio-downloads -->
+
+**电脑端支持 Markdown 排版**　打开已有对话，AI 回复、总结和「对比与采纳」中的标题、重点、列表、表格和代码块会自动排版。点「复制」可保留 Markdown 原文。点击文中的链接可复制网址，外部图片只显示说明文字。
 
 ## 用手机给电脑派个任务
 
