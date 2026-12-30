@@ -13,19 +13,32 @@
 </div>
 
 <!-- studio-downloads -->
-## 下载 · v2.0.3
+## 下载 · v2.1.0
 
 | 平台 | 下载与使用 |
 | --- | --- |
-| Windows x64 正式版 | [下载安装包](https://github.com/tdag/AI-Studio-Releases/releases/download/v2.0.3/AI-Studio-2.0.3-Setup.exe) |
-| Mac Apple Silicon（M 系列） | [未签名测试版](https://github.com/tdag/AI-Studio-Releases/releases/download/v2.0.3/AI-Studio-2.0.3-macOS-Apple-Silicon-Unsigned-Beta.zip) |
-| Mac Intel | [未签名测试版](https://github.com/tdag/AI-Studio-Releases/releases/download/v2.0.3/AI-Studio-2.0.3-macOS-Intel-Unsigned-Beta.zip) |
+| Windows x64 正式版 | [下载安装包](https://github.com/tdag/AI-Studio-Releases/releases/download/v2.1.0/AI-Studio-2.1.0-Setup.exe) |
+| Mac Apple Silicon（M 系列） | [未签名测试版](https://github.com/tdag/AI-Studio-Releases/releases/download/v2.1.0/AI-Studio-2.1.0-macOS-Apple-Silicon-Unsigned-Beta.zip) |
+| Mac Intel | [未签名测试版](https://github.com/tdag/AI-Studio-Releases/releases/download/v2.1.0/AI-Studio-2.1.0-macOS-Intel-Unsigned-Beta.zip) |
 | iPhone 和 Android | [打开手机网页版](https://tdag.github.io/AI-Studio-Releases/) |
 
-[更新说明与文件校验值](https://github.com/tdag/AI-Studio-Releases/releases/tag/v2.0.3) · [所有版本](https://github.com/tdag/AI-Studio-Releases/releases)
+[更新说明与文件校验值](https://github.com/tdag/AI-Studio-Releases/releases/tag/v2.1.0) · [所有版本](https://github.com/tdag/AI-Studio-Releases/releases)
 
 **Mac 测试说明**　两个包均未做 Apple 开发者签名、公证或 Mac 真机验收，系统可能阻止打开。解压后运行 AI Studio.app，工作台在默认浏览器中打开。
 <!-- /studio-downloads -->
+
+## 2.1 新功能 · 让 AI 交付一整个工程
+
+1. 在电脑普通工作群点击输入框下方的「讨论」，选择 **Agent 开发**。选一位已登录并开启文件交付权限的 Codex、Claude Code 或 Qwen Code 成员。
+2. 选一个已有的工作目录，新项目可以选空文件夹。需要借鉴其他项目时，另选最多两个互不重叠的只读目录。展开文件列表，勾选要共享的源码、AGENTS.md、角色或 SKILL.md。规则和技能只作为文字参考。
+3. 需要接着群里的结论开发时，勾选「附上本群最近 8 轮文字」。点「使用此配置」，填写需求，在发送前核对共享全文、工作目录和调用次数。消息里写的其他路径不会生效。
+4. 例如「做一个离线九宫格寻星游戏，入口用 index.html，样式放 css，玩法和计分放 src。点三次星星获胜，支持重置。」在「预览本轮网页」里试用，再点「审查修改 → 应用到项目」。
+
+默认先审查，可单独勾选自动写入。Studio 能新建子目录和文本文件，已有文件仅允许改动选中的普通源码。每个目录最多选 80 份资料，共 480 KB。每个任务最多改动 100 个文件，共 4 MB，每份不超过 200 KB。暂不直接生成二进制素材。
+
+Studio 代管文件操作，模型分批生成代码。每个任务最多调用 1、3、6 或 10 次，默认 3 次，共用 30 分钟时限。静态检查发现 JS 语法、JSON 解析或部分 HTML 引用错误时，可使用剩余次数修复。每次调用都可能消耗额度。未完成的工程不会自动写入。
+
+内置预览仅使用本轮交付的文件。应用后可在「测试与提交 → 运行检查」里确认运行 Node 测试、npm 构建或安装依赖。npm 需要另行安装。项目脚本会以当前系统账号运行，请只执行可信代码。检查失败可整理错误并创建修复草稿。通过检查且符合条件的 Git 仓库可单独确认本地提交，不会推送。
 
 ## 让工作群读懂你的项目
 
