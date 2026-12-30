@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="ring" x1=".25" y1="0" x2=".75" y2=".9">
+      <stop stop-color="#00beff"/><stop offset=".48" stop-color="#006fff"/><stop offset="1" stop-color="#002688"/>
+    </linearGradient>
+    <linearGradient id="crest" x1="0" y1=".65" x2=".91" y2=".3">
+      <stop stop-color="#55dbff"/><stop offset=".55" stop-color="#048cff"/><stop offset="1" stop-color="#0031b9"/>
+    </linearGradient>
+    <linearGradient id="wave"><stop stop-color="#008aff"/><stop offset=".4" stop-color="#00268d"/><stop offset=".78" stop-color="#0070fa"/><stop offset="1" stop-color="#001b8d"/></linearGradient>
+  </defs>
+  <path fill="#fff" d="M12 74a48 48 0 1 1 84 13L86 104 42 105 21 90Z"/>
+  <path fill="url(#ring)" d="M17 96C-10 62 7 8 53 6C99 3 126 50 103 89Q95 84 88 82C106 54 87 22 57 22C25 22 10 60 32 85Z"/>
+  <path fill="url(#crest)" d="M7 69C3 19 65 1 92 37C66 8 13 24 7 69Z"/>
+  <path fill="#7be3ff" opacity=".56" d="M6 58C6 30 28 6 58 6C37 10 12 30 6 58Z"/>
+  <path fill="url(#crest)" d="M15 93C48 94 53 67 84 81C102 89 111 101 126 87C116 110 94 110 78 99C51 80 42 105 15 93Z"/>
+  <path fill="url(#wave)" d="M12 92C44 104 52 76 76 87C98 97 107 106 126 87C116 113 93 119 71 102C53 88 35 111 12 92Z"/>
+  <path fill="url(#ring)" d="M16 101C38 110 52 91 67 102C74 107 82 114 96 115C73 125 66 110 52 110C40 110 26 116 16 101Z"/>
+  <path fill="url(#crest)" d="M108 85C115 79 114 68 120 69C129 71 118 82 108 85Z"/>
+  <g transform="translate(9 2) scale(.95) skewX(-8)">
+    <path d="M31 73 45 44Q47 39 53 39H60L71 72Q72 74 69 74H61L52 50L43 70Q41 74 37 74H31Z" fill="url(#ring)"/>
+    <path d="M31 74 45 44Q47 39 53 39H60L43 70Q41 74 37 74Z" fill="url(#crest)"/>
+    <path d="M44 69Q52 57 66 60L69 68Q57 63 44 69Z" fill="url(#wave)"/>
+    <path d="M74 47Q74 39 82 39H84V66Q84 74 76 74H74Z" fill="url(#ring)"/>
+  </g>
+</svg>
