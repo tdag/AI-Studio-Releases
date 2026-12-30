@@ -4,13 +4,46 @@
 
 # AI Studio · 把 AI 拉进同一个工作群
 
-**一条需求，听几种方案。选中好点子，@ 一位成员把它做成能打开的文件。**
+**在电脑上组一个 AI 团队，手机扫码就能发任务、看进度、验收网页。**
 
-[**下载 Windows x64 安装包 · v1.1.0**](https://github.com/tdag/AI-Studio-Releases/releases/download/v1.1.0/AI-Studio-1.1.0-Setup.exe)　·　[最新稳定版](https://github.com/tdag/AI-Studio-Releases/releases/latest)　·　[版本记录](https://github.com/tdag/AI-Studio-Releases/releases)
+[下载最新版本](https://github.com/tdag/AI-Studio-Releases/releases/latest)　·　[打开手机网页版](https://tdag.github.io/AI-Studio-Releases/)
 
-无需账号即可体验离线演练　·　内置 Node.js　·　支持应用内更新
+无需账号即可离线演练　·　同一网络下手机直连电脑　·　Windows 支持应用内更新
 
 </div>
+
+<!-- studio-downloads -->
+## 下载 · v2.0.0
+
+| 平台 | 下载与使用 |
+| --- | --- |
+| Windows x64 正式版 | [下载安装包](https://github.com/tdag/AI-Studio-Releases/releases/download/v2.0.0/AI-Studio-2.0.0-Setup.exe) |
+| Mac Apple Silicon（M 系列） | [未签名测试版](https://github.com/tdag/AI-Studio-Releases/releases/download/v2.0.0/AI-Studio-2.0.0-macOS-Apple-Silicon-Unsigned-Beta.zip) |
+| Mac Intel | [未签名测试版](https://github.com/tdag/AI-Studio-Releases/releases/download/v2.0.0/AI-Studio-2.0.0-macOS-Intel-Unsigned-Beta.zip) |
+| iPhone 和 Android | [打开手机网页版](https://tdag.github.io/AI-Studio-Releases/) |
+
+[更新说明与文件校验值](https://github.com/tdag/AI-Studio-Releases/releases/tag/v2.0.0) · [所有版本](https://github.com/tdag/AI-Studio-Releases/releases)
+
+**Mac 测试说明**　两个包均未做 Apple 开发者签名、公证或 Mac 真机验收，系统可能阻止打开。解压后运行 AI Studio.app，工作台在默认浏览器中打开。
+<!-- /studio-downloads -->
+
+## 用手机给电脑派个任务
+
+1. 手机和电脑连同一个可信 Wi-Fi，或使用允许设备互访的热点。在电脑点 **创作群 · 手机 → 设备 → 手机扫码直连 → 生成配对二维码**。
+2. 用手机相机扫码，在浏览器点 **连接这台电脑 → 发送回执到电脑**。收到提示后回到原页面，核对两端的六位数字。二维码 3 分钟内有效，请勿转发。
+3. 数字一致后，在电脑选「产品讨论组」，勾选「清单」和「核对」，设置调用次数，打开「允许派单、预览文件和验收」，确认连接。
+4. 手机切到「派单」，选「清单」，输入「画海报，写文案，确认时间」。打开交付的 **checklist.html** 看效果，再点「确认验收」或「退回修改」。
+
+<p align="center">
+  <img src="assets/mobile-chat.png" width="38%" alt="手机在工作群里查看本地成员的回复">
+  <img src="assets/mobile-preview.png" width="38%" alt="手机预览工作群交付的清单网页">
+</p>
+
+演练使用本地工具。想让 AI 自动回复，先在电脑配置可用的 CLI 或 API 成员，再在配对时授权。即梦、可灵等手动渠道仍需在对应应用生成作品后带回。
+
+**连接范围**　电脑保持开机并留在直连页，可最小化。每次授权最长 1 小时，电脑可随时撤销。手机只看到本次直连任务，无法浏览电脑上的历史群聊。GitHub Pages 只提供手机网页，聊天和交付通过局域网直连，不支持跨公网中转。想取消已发出的任务，请先点「停止任务」再断开。
+
+## 电脑工作台
 
 ![AI Studio 工作台，左侧切换项目和工作群，中间输入需求，右侧查看 Codex、Claude、千问和豆包的配置状态](assets/workgroup.png)
 
@@ -60,12 +93,12 @@
 <details>
 <summary><b>下载哪个文件？如何核对安装包？</b></summary>
 
-在[最新稳定版](https://github.com/tdag/AI-Studio-Releases/releases/latest)的 Assets 中选择以 `Setup.exe` 结尾的文件。`stable.json` 供客户端检查更新。这个仓库只用于发布安装包和使用说明，GitHub 自动生成的 Source code 压缩包不包含应用源码。
+Windows 选 `Setup.exe`。Mac 测试用户请在「关于本机」查看芯片，按 M 系列或 Intel 下载相应 ZIP。`stable.json` 供客户端检查更新。这个仓库只用于发布安装包和使用说明，GitHub 自动生成的 Source code 压缩包不包含应用源码。
 
-适用于 Windows x64，窗口需要 Microsoft Edge WebView2 运行时。当前安装器没有 Windows 代码签名。请核对下载仓库和对应版本说明中的 SHA-256。在下载目录打开 PowerShell，运行以下命令可查看 1.1.0 的文件摘要。
+Windows x64 窗口需要 Microsoft Edge WebView2 运行时。当前安装器没有 Windows 代码签名。请核对下载仓库和对应版本说明中的 SHA-256。在 PowerShell 运行以下命令，按提示输入下载文件的完整路径。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\AI-Studio-1.1.0-Setup.exe
+Get-FileHash -Algorithm SHA256 -LiteralPath (Read-Host '下载文件的完整路径')
 ```
 
 </details>
@@ -78,7 +111,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\AI-Studio-1.1.0-Setup.exe
 </details>
 
 <details>
-<summary><b>如何升级、备份或卸载？</b></summary>
+<summary><b>Windows 如何升级、备份或卸载？</b></summary>
 
 - **更新**　从 1.1.0 起，在「设置与模型 → 版本与备份」检查稳定版、切换预览版或关闭检查。确认更新后，程序核验签名和安装包摘要，备份数据库并重启。安装失败时会尝试恢复旧程序。
 - **旧版升级**　先备份，从系统托盘退出本地服务，再运行新版安装器，选择原来 `AI Studio.exe` 所在的目录。保留聊天、成员及交付文件，重启后需重新填写临时密钥。
