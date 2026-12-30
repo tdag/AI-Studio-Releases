@@ -13,19 +13,29 @@
 </div>
 
 <!-- studio-downloads -->
-## 下载 · v2.0.2
+## 下载 · v2.0.3
 
 | 平台 | 下载与使用 |
 | --- | --- |
-| Windows x64 正式版 | [下载安装包](https://github.com/tdag/AI-Studio-Releases/releases/download/v2.0.2/AI-Studio-2.0.2-Setup.exe) |
-| Mac Apple Silicon（M 系列） | [未签名测试版](https://github.com/tdag/AI-Studio-Releases/releases/download/v2.0.2/AI-Studio-2.0.2-macOS-Apple-Silicon-Unsigned-Beta.zip) |
-| Mac Intel | [未签名测试版](https://github.com/tdag/AI-Studio-Releases/releases/download/v2.0.2/AI-Studio-2.0.2-macOS-Intel-Unsigned-Beta.zip) |
+| Windows x64 正式版 | [下载安装包](https://github.com/tdag/AI-Studio-Releases/releases/download/v2.0.3/AI-Studio-2.0.3-Setup.exe) |
+| Mac Apple Silicon（M 系列） | [未签名测试版](https://github.com/tdag/AI-Studio-Releases/releases/download/v2.0.3/AI-Studio-2.0.3-macOS-Apple-Silicon-Unsigned-Beta.zip) |
+| Mac Intel | [未签名测试版](https://github.com/tdag/AI-Studio-Releases/releases/download/v2.0.3/AI-Studio-2.0.3-macOS-Intel-Unsigned-Beta.zip) |
 | iPhone 和 Android | [打开手机网页版](https://tdag.github.io/AI-Studio-Releases/) |
 
-[更新说明与文件校验值](https://github.com/tdag/AI-Studio-Releases/releases/tag/v2.0.2) · [所有版本](https://github.com/tdag/AI-Studio-Releases/releases)
+[更新说明与文件校验值](https://github.com/tdag/AI-Studio-Releases/releases/tag/v2.0.3) · [所有版本](https://github.com/tdag/AI-Studio-Releases/releases)
 
 **Mac 测试说明**　两个包均未做 Apple 开发者签名、公证或 Mac 真机验收，系统可能阻止打开。解压后运行 AI Studio.app，工作台在默认浏览器中打开。
 <!-- /studio-downloads -->
+
+## 让工作群读懂你的项目
+
+1. 在「项目设置」绑定本地文件夹。在普通工作群选择「讨论」或「独立交付」，点输入框下方的「项目资料」。问到目录或版本时，Studio 也会提示你选择文件。
+2. 勾选 README、版本声明、Agent、技能或相关源码。一次最多 12 份，合计 240 KB。点「核对共享内容与职责」检查原文，去掉敏感内容，再确认接收人。输入路径本身不会授予目录权限。
+3. 想接着上次的结论做，可以在确认页附上本群最近 8 轮文字。独立交付的文件保存在单独的任务目录。要审查差异并写回原项目，请用「项目开发」。
+
+**点名与切群**　输入 `@成员` 或 `@所有人` 时，匹配的名字会高亮。讨论可以发给全员，执行请只点一位。切换项目再回来，会回到这台电脑上次选中的工作群。
+
+**长任务**　独立交付和项目开发默认每步 30 分钟，讨论默认 6 分钟。可在「上下文与定时」选择 6、15、30 或 60 分钟。任务详情显示已用时间。超时不会自动重发，请先核对服务端记录。
 
 ## 在电脑上粘贴文件和编辑消息
 
