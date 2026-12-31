@@ -13,16 +13,16 @@
 </div>
 
 <!-- studio-downloads -->
-## 下载 · v2.1.0
+## 下载 · v2.1.1
 
 | 平台 | 下载与使用 |
 | --- | --- |
-| Windows x64 正式版 | [下载安装包](https://github.com/tdag/AI-Studio-Releases/releases/download/v2.1.0/AI-Studio-2.1.0-Setup.exe) |
-| Mac Apple Silicon（M 系列） | [未签名测试版](https://github.com/tdag/AI-Studio-Releases/releases/download/v2.1.0/AI-Studio-2.1.0-macOS-Apple-Silicon-Unsigned-Beta.zip) |
-| Mac Intel | [未签名测试版](https://github.com/tdag/AI-Studio-Releases/releases/download/v2.1.0/AI-Studio-2.1.0-macOS-Intel-Unsigned-Beta.zip) |
+| Windows x64 正式版 | [下载安装包](https://github.com/tdag/AI-Studio-Releases/releases/download/v2.1.1/AI-Studio-2.1.1-Setup.exe) |
+| Mac Apple Silicon（M 系列） | [未签名测试版](https://github.com/tdag/AI-Studio-Releases/releases/download/v2.1.1/AI-Studio-2.1.1-macOS-Apple-Silicon-Unsigned-Beta.zip) |
+| Mac Intel | [未签名测试版](https://github.com/tdag/AI-Studio-Releases/releases/download/v2.1.1/AI-Studio-2.1.1-macOS-Intel-Unsigned-Beta.zip) |
 | iPhone 和 Android | [打开手机网页版](https://tdag.github.io/AI-Studio-Releases/) |
 
-[更新说明与文件校验值](https://github.com/tdag/AI-Studio-Releases/releases/tag/v2.1.0) · [所有版本](https://github.com/tdag/AI-Studio-Releases/releases)
+[更新说明与文件校验值](https://github.com/tdag/AI-Studio-Releases/releases/tag/v2.1.1) · [所有版本](https://github.com/tdag/AI-Studio-Releases/releases)
 
 **Mac 测试说明**　两个包均未做 Apple 开发者签名、公证或 Mac 真机验收，系统可能阻止打开。解压后运行 AI Studio.app，工作台在默认浏览器中打开。
 <!-- /studio-downloads -->
@@ -36,7 +36,11 @@
 
 默认先审查，可单独勾选自动写入。Studio 能新建子目录和文本文件，已有文件仅允许改动选中的普通源码。每个目录最多选 80 份资料，共 480 KB。每个任务最多改动 100 个文件，共 4 MB，每份不超过 200 KB。暂不直接生成二进制素材。
 
-Studio 代管文件操作，模型分批生成代码。每个任务最多调用 1、3、6 或 10 次，默认 3 次，共用 30 分钟时限。静态检查发现 JS 语法、JSON 解析或部分 HTML 引用错误时，可使用剩余次数修复。每次调用都可能消耗额度。未完成的工程不会自动写入。
+**默认按需调用**　在「Agent 开发」选好成员和目录后即可派单，无需预估调用次数。模型报告完成、待办清单已清空、存在实际文件改动且静态检查没有报错时，Studio 会结束生成。静态检查覆盖 JS 语法、JSON 解析和部分 HTML 资源引用，实际功能仍需验收。
+
+**管理用量**　自动模式没有固定调用次数，每次都可能消耗额度。默认共用 30 分钟，可在「上下文与定时」调整。展开「高级选项」可为本次设置 1 至 100 次的调用上限，留空恢复自动模式。
+
+**接着上次的进度做**　每批通过文件校验后保存在本机。连续 3 轮文件内容没有新进展、达到时间或次数上限、额度不足或权限受限时会暂停。手动停止也保留已收齐的批次。可在原任务点「查看已保存的文件」或「从保存点继续」，补充需求并确认。继续时会重新核对目录、资料和待修改文件，默认先审查再写入。重启不会自动发起调用。
 
 内置预览仅使用本轮交付的文件。应用后可在「测试与提交 → 运行检查」里确认运行 Node 测试、npm 构建或安装依赖。npm 需要另行安装。项目脚本会以当前系统账号运行，请只执行可信代码。检查失败可整理错误并创建修复草稿。通过检查且符合条件的 Git 仓库可单独确认本地提交，不会推送。
 
