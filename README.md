@@ -13,21 +13,35 @@
 </div>
 
 <!-- studio-downloads -->
-## 下载 · v2.1.1
+## 下载 · v2.2.0
 
 | 平台 | 下载与使用 |
 | --- | --- |
-| Windows x64 正式版 | [下载安装包](https://github.com/tdag/AI-Studio-Releases/releases/download/v2.1.1/AI-Studio-2.1.1-Setup.exe) |
-| Mac Apple Silicon（M 系列） | [未签名测试版](https://github.com/tdag/AI-Studio-Releases/releases/download/v2.1.1/AI-Studio-2.1.1-macOS-Apple-Silicon-Unsigned-Beta.zip) |
-| Mac Intel | [未签名测试版](https://github.com/tdag/AI-Studio-Releases/releases/download/v2.1.1/AI-Studio-2.1.1-macOS-Intel-Unsigned-Beta.zip) |
+| Windows x64 正式版 | [下载安装包](https://github.com/tdag/AI-Studio-Releases/releases/download/v2.2.0/AI-Studio-2.2.0-Setup.exe) |
+| Mac Apple Silicon（M 系列） | [未签名测试版](https://github.com/tdag/AI-Studio-Releases/releases/download/v2.2.0/AI-Studio-2.2.0-macOS-Apple-Silicon-Unsigned-Beta.zip) |
+| Mac Intel | [未签名测试版](https://github.com/tdag/AI-Studio-Releases/releases/download/v2.2.0/AI-Studio-2.2.0-macOS-Intel-Unsigned-Beta.zip) |
 | iPhone 和 Android | [打开手机网页版](https://tdag.github.io/AI-Studio-Releases/) |
 
-[更新说明与文件校验值](https://github.com/tdag/AI-Studio-Releases/releases/tag/v2.1.1) · [所有版本](https://github.com/tdag/AI-Studio-Releases/releases)
+[更新说明与文件校验值](https://github.com/tdag/AI-Studio-Releases/releases/tag/v2.2.0) · [所有版本](https://github.com/tdag/AI-Studio-Releases/releases)
 
 **Mac 测试说明**　两个包均未做 Apple 开发者签名、公证或 Mac 真机验收，系统可能阻止打开。解压后运行 AI Studio.app，工作台在默认浏览器中打开。
 <!-- /studio-downloads -->
 
-## 2.1 新功能 · 让 AI 交付一整个工程
+## 2.2 新功能 · 让多个 AI 一起开发
+
+在电脑普通工作群点「讨论 → Agent 开发」。主程负责拆分任务、整合和修复。即便只有 Codex 能写代码，也能邀请群里已配置的豆包、DeepSeek 等自动回复成员提供策划或审查意见。
+
+| 模式 | 怎么用 |
+|---|---|
+| 单人开发 | 默认模式，由一位开发成员完成工程。 |
+| 多人协作 | 在主程之外选择 1 至 5 位成员。给每位成员选择开发、策划或审查，可填写分工。 |
+| 自动组队 | 保留选定的主程，按需求关键词和成员职责推荐最多 3 位队友。发送前可点「调整分工」。推荐过程不调用模型。 |
+
+主程和开发成员需要开启「允许交付文本和代码文件」，并使用 Codex、Claude Code 或 Qwen Code。策划和审查只返回文字。CLI 检测通过仍需确认登录与额度。全队都会收到勾选资料和共享上下文，还可能收到前序意见与暂存代码节选。确认前请核对每位成员、服务地址与模型。
+
+同一任务内最多 3 个不同服务并行，同类服务排队。同一文件出现并行修改时，后返回的成员会基于最新暂存版本重新合并。若安排了审查，所有审查成员通过后才能交付。退回会触发主程返工和复审，连续 3 次退回将暂停。团队共用总时限和调用上限，拆分、合并与返工都会计入。暂停后可从保存点继续，已完成的分工会保留。
+
+## 让 AI 交付一整个工程
 
 1. 在电脑普通工作群点击输入框下方的「讨论」，选择 **Agent 开发**。选一位已登录并开启文件交付权限的 Codex、Claude Code 或 Qwen Code 成员。
 2. 选一个已有的工作目录，新项目可以选空文件夹。需要借鉴其他项目时，另选最多两个互不重叠的只读目录。展开文件列表，勾选要共享的源码、AGENTS.md、角色或 SKILL.md。规则和技能只作为文字参考。
